@@ -1,0 +1,646 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+        url("./k2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: zoomBg 10s ease-in-out infinite alternate;
+}
+
+@keyframes zoomBg {
+    0% {
+        background-size: 100%;
+    }
+
+    100% {
+        background-size: 110%;
+    }
+}
+
+.hero-content {
+    padding-left: 50px;
+    padding-top: 120px;
+    max-width: 700px;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    color: white;
+    animation: fadeUp 1.5s ease;
+}
+
+.hero-content p {
+    animation: fadeUp 2s ease;
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(to right, #ffd700, #ffb300);
+    color: #111;
+    padding: 14px 30px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.4s;
+    margin-right: 15px;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #ffd700;
+}
+
+.hero-buttons {
+    animation: fadeUp 2.5s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: transparent;
+
+
+}
+
+.navbar ul {
+    display: flex;
+
+}
+
+.navbar ul li {
+    list-style: none;
+    padding: 20px;
+    font-size: 24px;
+}
+
+.navbar ul li a {
+    color: #f5f5f5;
+    font-weight: 500;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    color: #ffd700;
+}
+
+.navbar ul li a {
+    position: relative;
+}
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #ffd700;
+    transition: 0.4s;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+
+.about-krishna {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+        url("./krishna.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: zoomBg 10s ease-in-out infinite alternate;
+    display: flex;
+    align-items: center;
+
+
+}
+
+.about-content {
+    padding-left: 50px;
+    max-width: 700px;
+
+}
+
+
+.about-content h2 {
+    font-size: 70px;
+    animation: fadeUp 1.5s ease;
+    color: white;
+
+}
+
+.about-content p {
+    animation: fadeUp 2s ease;
+    color: white;
+}
+
+
+.story-section {
+    padding: 60px 40px;
+    background: linear-gradient(to bottom, #050816, #0b1437, #111827);
+}
+
+.story-section h2 {
+    text-align: center;
+    font-size: 50px;
+    color: #ffd369;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.story-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+}
+
+.story-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 25px;
+    overflow: hidden;
+    transition: 0.5s ease;
+    position: relative;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.story-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(255, 196, 0, 0.25);
+}
+
+.story-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    transition: 0.6s ease;
+}
+
+.story-card:hover img {
+    transform: scale(1.08);
+}
+
+.story-content {
+    padding: 25px;
+}
+
+.story-content h3 {
+    font-size: 28px;
+    color: #ffd369;
+    margin-bottom: 15px;
+}
+
+.story-content p {
+    color: #d1d5db;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.story-card::before {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -100%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg,
+            transparent,
+            rgba(255, 255, 255, 0.08),
+            transparent);
+    transform: rotate(25deg);
+    transition: 0.8s;
+}
+
+.story-card:hover::before {
+    left: 100%;
+    top: 100%;
+}
+
+.struggles-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+        url("./struggle.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: zoomBg 10s ease-in-out infinite alternate;
+    display: flex;
+    align-items: center;
+
+
+}
+
+.struggle-content {
+    padding-left: 50px;
+    max-width: 700px;
+
+}
+
+
+.struggle-content h2 {
+    font-size: 70px;
+    color: white;
+    animation: fadeUp 1.5s ease;
+}
+
+
+.struggle-content p {
+    animation: fadeUp 2s ease;
+    color: white;
+}
+
+
+.achievements-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+        url("./stug3.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: zoomBg 10s ease-in-out infinite alternate;
+    display: flex;
+    align-items: center;
+
+
+}
+
+.achievement-content {
+    padding-left: 50px;
+    max-width: 700px;
+
+}
+
+
+.achievement-content h2 {
+    font-size: 70px;
+    color: white;
+    animation: fadeUp 1.5s ease;
+
+}
+
+.achievement-content p {
+    animation: fadeUp 2s ease;
+    color: white;
+}
+
+
+
+
+.flutes-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url("./flute.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: zoomBg 10s ease-in-out infinite alternate;
+    display: flex;
+    align-items: center;
+}
+
+.flute-content {
+    padding-left: 50px;
+    max-width: 700px;
+
+}
+
+
+.flute-content h2 {
+    font-size: 70px;
+    color: white;
+    animation: fadeUp 1.5s ease;
+
+
+}
+
+
+
+.flute-content p {
+    animation: fadeUp 2s ease;
+    color: white;
+
+
+}
+
+
+
+.quotes-section {
+    padding: 100px 80px;
+    background: linear-gradient(rgba(5, 8, 22, 0.9),
+            rgba(11, 20, 55, 0.9)),
+        url("./pf.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+.quotes-section h2 {
+    font-size: 70px;
+    color: #ffd369;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.quotes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.quote-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 25px;
+    padding: 35px;
+    backdrop-filter: blur(10px);
+    transition: 0.5s ease;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.quote-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(255, 196, 0, 0.2);
+}
+
+.quote-icon {
+    font-size: 60px;
+    color: #ffd369;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.quote-card p {
+    color: #e5e7eb;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.quote-card h4 {
+    color: #ffd369;
+    font-size: 18px;
+}
+
+.featured {
+    grid-column: span 2;
+}
+
+.footer {
+    background: linear-gradient(rgba(5, 8, 22, 0.92),
+            rgba(2, 3, 10, 0.95)),
+        url("./pf.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo h2 {
+    color: #ffd369;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.footer-logo p,
+.footer-quote p,
+.footer-bottom p {
+    color: #d1d5db;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    color: #ffd369;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #d1d5db;
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.footer-links a:hover {
+    color: #ffd369;
+    padding-left: 8px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 20px;
+}
+
+.menu-icon {
+    display: none;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        min-height: 70vh;
+        /* padding: 40px 30px; */
+
+    }
+
+    .menu-icon {
+
+        display: block;
+        font-size: 28px;
+        color: #ffb300;
+        cursor: pointer;
+        
+    }
+
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 10px;
+        width: 200px;
+        background: #111;
+        border: 10px;
+        overflow: hidden;
+    }
+
+    #menu-toggle:checked~.navbar {
+        display: block;
+    }
+
+    .navbar ul {
+
+        flex-direction: column;
+    }
+
+    .navbar ul li {
+        border-bottom: 1px solid #333;
+
+    }
+
+    .navbar ul li a {
+        display: block;
+        padding: 12px;
+        font-size: 16px;
+
+    }
+
+    .hero-content {
+        padding: 20px;
+        padding-top: 80px;
+
+    }
+
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        padding-top: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about-krishna {
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+    }
+
+
+    .about-content h2 {
+        font-size: 22px;
+    }
+
+    .struggles-section {
+        min-height: 30vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .struggle-content h2 {
+
+        font-size: 22px;
+    }
+
+    .achievements-section {
+        min-height: 30vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .achievement-content h2 {
+        font-size: 22px;
+    }
+
+    .flutes-section {
+        min-height: 30vh;
+        display: flex;
+        align-items: center;
+    }
+
+
+    .flute-content h2 {
+        font-size: 22px;
+    }
+
+
+
+    .story-cards {
+        grid-template-columns: 1fr;
+    }
+
+
+
+    .quotes-section {
+        padding: 60px 20px;
+    }
+
+    .quotes-section h2 {
+        font-size: 32px;
+    }
+
+    .featured {
+        grid-column: span 1;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+
+}
